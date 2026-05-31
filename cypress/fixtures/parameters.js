@@ -1,0 +1,15 @@
+export const parametersAccountManager = {
+  role: "Account Manager",
+  subtitleMainPage: "Zaloguj się do naszego super bezpiecznego systemu!",
+  subtitleRegisterPage: "Załóż konto w naszym systemie!",
+  formURL: "https://frontendpodyplomowe.github.io/logging",
+  linkText: "Zarejestruj się!",
+  buttonText: "Zaloguj się!",
+  backToLoginText: "Wróć do logowania!",
+  testedLogin: "testerka",
+  testedPassword: "123",
+  setUpAccountButton: "Załóż konto",
+  loginErrorMsg: "Błędny login lub hasło",
+  emptyRegisterMsg: "Musisz podać login i hasło!",
+  logOutButton: "Wyloguj się",
+};
